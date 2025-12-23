@@ -76,3 +76,4 @@ print("padi 5", padi5, "kedelai 5", kedelai5)
 print("perintah ke 6")
 for l in data_panen.values():
     print(l['nama_lokasi'], "PERLU PERHATIAN" if l['hasil_panen']['padi'] > 1300 or l['hasil_panen']['jagung'] > 800 else "kondisi baik")
+#tugas gitgit loggit 
